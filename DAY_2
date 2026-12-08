@@ -1,11 +1,11 @@
-//by using escape sequence
+1.//by using escape sequence
 class Main{
     public static void main(String[]args){
         System.out.println("NGP \"CS\" batch");
     }
 }
 
-//by using user input(int)
+2.//by using user input(int)
 import java.util.Scanner;
 class Main{
     public static void main(String[]args){
@@ -15,7 +15,7 @@ class Main{
     }
 }
 
-//by using user input(float)
+3.//by using user input(float)
 import java.util.Scanner;
 class Main{
     public static void main(String[]args){
@@ -24,3 +24,64 @@ class Main{
     System.out.println(a%10);
     }
 }
+
+4.//greatest of two numbers
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+     Scanner sc=new Scanner(System.in);
+     int a = sc.nextInt();
+     int b =sc.nextInt();
+     if(a>b)
+     System.out.println("a is greater");
+    else
+    System.out.println("b is greater");
+}
+}
+
+5.//to check a number range
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+     Scanner sc=new Scanner(System.in);
+     int a = sc.nextInt();
+     if(a>0)
+     System.out.print(a + " is positive");
+     else if(a<0)
+     System.out.print(a + " is negative");
+     else
+     System.out.print(a + " is zero");
+     
+}
+}
+
+
+6.//divisible by 3
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+     Scanner sc=new Scanner(System.in);
+    int a = sc.nextInt();
+    if(a%3==0)
+    System.out.print("DIVISIBLE BY 3");
+    else
+    System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS " +a%3);
+}
+}
+
+
+7.//Leap year
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+     Scanner sc=new Scanner(System.in);
+    int year = sc.nextInt();
+    if(year%400==00 || (year%4==0 && year %100!=0))
+    System.out.print("Leap year");
+    else
+    System.out.print("Not a Leap year");
+   
+}
+}
+
+
