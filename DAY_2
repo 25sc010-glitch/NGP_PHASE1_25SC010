@@ -6,12 +6,21 @@ class Main{
 }
 
 //by using user input(int)
-
 import java.util.Scanner;
 class Main{
     public static void main(String[]args){
     Scanner obj =new Scanner(System.in);
     int a=obj.nextInt();
+    System.out.println(a%10);
+    }
+}
+
+//by using user input(float)
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+    Scanner obj =new Scanner(System.in);
+    float a=obj.nextFloat();
     System.out.println(a%10);
     }
 }
