@@ -1,0 +1,243 @@
+
+
+Skip to content
+Using Dr.N.G.P. Institute of Technology Mail with screen readers
+
+1 of 647
+(no subject)
+External
+Inbox
+Sahishnu Theeban <sahishnu8123@gmail.com>
+1:39 PM (0 minutes ago)
+to me
+
+Be careful with this message.
+This message appears to be from Sahishnu Theeban but you've never received messages from this email address. Don't reply to this message unless you trust the sender and the message.
+
+Report phishingLooks safe
+     //  checking valid time
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       int hh = sc.nextInt();
+       int mm = sc.nextInt();
+       int ss = sc.nextInt();
+       
+       if((hh>= 0 && hh<= 23)&&(mm>=0 && mm<=59)&&(ss>=0 && ss<=59)){
+           System.out.println("it is valid");
+       }
+       else {
+           System.out.println("not valid time");
+   }
+   
+
+}
+}
+
+
+       //switch case
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       int h = sc.nextInt();
+      switch(h){
+          case 1:
+              System.out.print("CSE");
+              break;
+          case 2:
+              System.out.print("EEE");
+              break;
+          case 3:
+              System.out.print("CSBS");
+              break;
+          case 4:
+              System.out.print("CS");
+              break;
+          case 5:
+              System.out.print("AIDS");
+              break;
+          default:
+              System.out.print("invalid");
+      }
+   }
+}
+
+
+
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       int a = sc.nextInt();
+       int b = sc.nextInt();
+       char c = sc.next().charAt(0);
+      switch(c){
+          case '+':
+              System.out.printf("%d",a+b);
+              break;
+          case '-':
+              System.out.printf("%d",a-b);
+              break;
+          case '*':
+              System.out.printf("%d",a*b);
+              break;
+          case '/':
+              System.out.printf("%d",a/b);
+              break;
+          default:
+              System.out.print("invalid");
+      }
+   }
+}
+
+
+
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       int a = sc.nextInt();
+       int n = sc.nextInt();
+       for(int i=a;i<=n;i++){
+           System.out.print(i+" ");
+       }
+      }
+   }
+
+
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       
+       int n = sc.nextInt();
+       for(int i=1;i<=n;i++){
+           if(n%i==0)
+           System.out.print(i);
+       }
+      }
+   }
+
+
+
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       int t=1;
+       int n = sc.nextInt();
+       for(int i=1;i<=n;i++)
+            t*=i;
+         
+           System.out.print(t+" ");
+       
+      }
+   }
+
+
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       
+       int a = sc.nextInt();
+       int n = sc.nextInt();
+       
+       for(int i=1;i<=a;i++)
+            System.out.println(i+"*"+n+"="+i*n);
+       
+      }
+   }
+
+
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       
+       int a = sc.nextInt();
+       int n = sc.nextInt();
+       int s = 0;
+       for(int i=1;i<=a;i++){
+           
+               s=s+n;
+               System.out.println(i+"*"+n+"="+s);
+           
+       }
+      }
+   }
+
+
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       
+       int a = sc.nextInt();
+       int c=0;
+       while(a!=0){
+           a=a/10;
+           c++;
+       }
+           System.out.print(c);
+       }
+   
+}
+   
+
+
+
+import java.util.*;
+
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+       
+       int a = sc.nextInt();
+       int c=0;
+       while(a!=0){
+           c+=a%10;
+           a/=10;
+       }
+           System.out.print(c);
+       }
+   
+}
+
+   
+
+
+
+
+
+
