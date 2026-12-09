@@ -1,21 +1,4 @@
-
-
-Skip to content
-Using Dr.N.G.P. Institute of Technology Mail with screen readers
-
-1 of 647
-(no subject)
-External
-Inbox
-Sahishnu Theeban <sahishnu8123@gmail.com>
-1:39 PM (0 minutes ago)
-to me
-
-Be careful with this message.
-This message appears to be from Sahishnu Theeban but you've never received messages from this email address. Don't reply to this message unless you trust the sender and the message.
-
-Report phishingLooks safe
-     //  checking valid time
+1.//  checking valid time
 
 import java.util.*;
 
@@ -38,8 +21,7 @@ public static void main(String[] args) {
 }
 }
 
-
-       //switch case
+2. //switch case
 
 import java.util.*;
 
@@ -71,8 +53,7 @@ public static void main(String[] args) {
 }
 
 
-
-
+3.//
 import java.util.*;
 
 public class Main
@@ -103,7 +84,7 @@ public static void main(String[] args) {
 
 
 
-
+4.//
 import java.util.*;
 
 public class Main
@@ -119,7 +100,7 @@ public static void main(String[] args) {
    }
 
 
-
+5.//
 import java.util.*;
 
 public class Main
@@ -137,7 +118,7 @@ public static void main(String[] args) {
 
 
 
-
+6.//
 import java.util.*;
 
 public class Main
@@ -155,7 +136,7 @@ public static void main(String[] args) {
    }
 
 
-
+7.//
 import java.util.*;
 
 public class Main
@@ -173,7 +154,7 @@ public static void main(String[] args) {
    }
 
 
-
+8.//
 import java.util.*;
 
 public class Main
@@ -194,7 +175,7 @@ public static void main(String[] args) {
    }
 
 
-
+9.//
 import java.util.*;
 
 public class Main
@@ -215,7 +196,7 @@ public static void main(String[] args) {
    
 
 
-
+10.//
 import java.util.*;
 
 public class Main
@@ -234,7 +215,23 @@ public static void main(String[] args) {
    
 }
 
-   
+11.//count   
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+      Scanner sc=new Scanner(System.in);
+      int n = sc.nextInt();
+      int s = sc.nextInt();
+      int count=0;
+      while(n!=0){
+          int d=n%10;
+          if(d==s)
+          count++;
+          n=n/10;
+      }
+      System.out.print(count);
+    }
+}
 
 
 
