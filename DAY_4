@@ -1,0 +1,503 @@
+
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c = 0;
+        if(n<=1)
+        return;
+       
+        for(int i = 2; i<=n/2 ;i++)
+           if(n%i==0){
+           c++;
+         System.out.print("not prime");
+               break;
+           }
+           if(c==0){
+               System.out.print("is prime");
+           }
+    }  
+}
+
+           // prime number
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a = sc.nextInt();
+       
+        for(int i = n;i<=a;i++){
+            int c=0;
+          for(int j = 2; j<=i/2 ;j++)
+           if(i%j==0){
+               c++;
+             
+             
+               break;
+           }
+           if(c==0){
+               
+               System.out.print(i+" ");
+           }
+    }   }
+}
+
+              // prime number (if input is from 0)
+
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a = sc.nextInt();
+         while(n<=1){
+            n=n+1; }
+         
+        for(int i = n;i<=a;i++){
+           
+            int c=0;
+          for(int j = 2; j<=i/2 ;j++)
+           if(i%j==0){
+               c++;
+             
+             
+               break;
+           }
+           if(c==0){
+               
+               System.out.print(i+" ");
+               
+           }
+    }          
+    }
+}
+
+
+
+
+// ARMSTRONG NUMBER
+
+
+
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int a = n;
+int temp = n;
+int sum = 0;
+int c=0;
+while(n!=0){
+   n/=10;
+   c++;
+}
+while(a!=0){
+   int d = a%10;
+   sum = sum+(int)Math.pow(d,c);
+   a/=10;
+}
+if(temp==sum){
+   System.out.println(sum+" is a Armstrong number.");
+}
+else{
+   System.out.println(temp+" is not a Armstrong number.");
+}
+}
+}
+
+
+
+
+
+      //* PATTERN
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){                              
+            for (c=0;c<n-r-1;c++)
+            System.out.print(" ");
+            for (c=0;c<n;c++)
+            System.out.print("*");
+        }
+       
+    }
+}
+
+
+
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){                                5
+           for (c=0;c<=r-1;c++)                                               *****
+            System.out.print(" ");                                             *****
+            for (c=0;c<n;c++)                                                   *****
+            System.out.print("*");                                               *****
+        }                                                                         *****
+       
+    }
+}
+
+
+
+
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+            for (c=0;c<n-r;c++)
+            System.out.print("*");
+            for (c=0;c<=r-1;c++)
+            System.out.print(" ");
+            for (c=0;c<n-r;c++)
+            System.out.print("*");
+        }
+       
+    }
+}
+
+
+
+
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+            for (c=0;c<=r;c++)
+            System.out.print("*");
+            for (c=0;c<n-r-1;c++)
+            System.out.print(" ");
+            for (c=0;c<=r;c++)
+            System.out.print("*");
+        }
+       
+    }
+}
+
+*    *
+**   **
+***  ***
+**** ****
+**********
+
+
+
+
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n-1;r++,System.out.println()){
+            for (c=0;c<=r;c++)
+            System.out.print("*");}
+        for(r=0;r<n;r++,System.out.println()){
+            for (c=0;c<n-r;c++)
+            System.out.print("*");}
+       
+    }
+}
+
+*
+**
+***
+****
+*****
+****
+***
+**
+*
+
+
+
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+            for (c=0;c<=r;c++)
+            System.out.print("*");
+            for (c=0;c<n-r-1;c++)
+            System.out.print(" ");
+            for (c=0;c<n-r-1;c++)
+            System.out.print(" ");
+            for (c=0;c<=r;c++)
+            System.out.print("*");
+        }
+       
+    }
+}
+
+*        *
+**      **
+***    ***
+****  ****
+**********
+
+
+
+
+
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int c,r;
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<=r; c++)
+System.out.print("*");
+for (c=0; c<n-r-1; c++)
+System.out.print(" ");
+for (c=0; c<n-r-1; c++)
+System.out.print(" ");
+for (c=0; c<=r; c++)
+System.out.print("*");
+}
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<n-r-1; c++)
+System.out.print("*");
+for (c=0; c<=r; c++)
+System.out.print(" ");
+for (c=0; c<=r; c++)
+System.out.print(" ");
+for (c=0; c<n-r-1; c++)
+System.out.print("*");}
+}
+}
+
+
+*        *
+**      **
+***    ***
+****  ****
+**********
+****  ****
+***    ***
+**      **
+*        *
+
+
+
+
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int c,r;
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<n-r; c++)
+System.out.print("*");
+for (c=0; c<=r-1; c++)
+System.out.print(" ");
+for (c=0; c<=r-1; c++)
+System.out.print(" ");
+for (c=0; c<n-r; c++)
+System.out.print("*");}
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<=r; c++)
+System.out.print("*");
+for (c=0; c<n-r-1; c++)
+System.out.print(" ");
+for (c=0; c<n-r-1; c++)
+System.out.print(" ");
+for (c=0; c<=r; c++)
+System.out.print("*");}
+}
+}
+
+
+********************
+*********  *********
+********    ********
+*******      *******
+******        ******
+*****          *****
+****            ****
+***              ***
+**                **
+*                  *
+*                  *
+**                **
+***              ***
+****            ****
+*****          *****
+******        ******
+*******      *******
+********    ********
+*********  *********
+********************
+
+
+
+
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int c,r;
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<r+1; c++)
+System.out.print(c+1+" ");
+}
+}
+}
+
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+
+
+
+
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int r,c;
+for(c=0; c<n; c++,System.out.println()) {
+for (r=0; r<n; r++)
+System.out.print(c+1);
+}
+}
+}
+
+11111
+22222
+33333
+44444
+55555
+
+
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int r,c;
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<r+1; c++)
+System.out.print(r+1);
+}
+}
+}
+
+
+1
+22
+333
+4444
+55555
+
+
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int r,c;
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<n-r; c++)
+System.out.print(c+1);
+}
+}
+}
+
+12345
+1234
+123
+12
+1
+
+
+
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int r,c;
+
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<r+1; c++)
+  System.out.print(r+1);}
+
+for(r=0; r<n; r++,System.out.println()) {
+for (c=0; c<n-r-1; c++)
+  System.out.print(n-r-1);
+}
+}
+}
+
+
+1
+22
+333
+4444
+55555
+4444
+333
+22
+1
+
+
+
+
+
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int r,c;
+int x=1;
+
+for(r=0; r<n; r++,System.out.println()) {
+            for (c=0; c<=r; c++){
+  System.out.print(x+" ");
+  x++;}
+ 
+}
+}
+}
+
+1
+2 3
+4 5 6
+7 8 9 10
+11 12 13 14 15 
+
