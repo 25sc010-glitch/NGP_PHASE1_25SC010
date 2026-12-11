@@ -1,5 +1,4 @@
-
-
+1.//
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -21,8 +20,7 @@ class Main{
     }  
 }
 
-           // prime number
-
+2.// prime number
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -46,9 +44,7 @@ class Main{
     }   }
 }
 
-              // prime number (if input is from 0)
-
-
+3. // prime number (if input is from 0)
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -80,11 +76,7 @@ class Main{
 
 
 
-// ARMSTRONG NUMBER
-
-
-
-
+4.// ARMSTRONG NUMBER
 import java.util.*;
 public class Main
 {
@@ -116,9 +108,7 @@ else{
 
 
 
-
-      //* PATTERN
-
+5. //* PATTERN
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -137,7 +127,7 @@ class Main{
 
 
 
-
+6.//
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -157,7 +147,7 @@ class Main{
 
 
 
-
+7.//
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -179,7 +169,7 @@ class Main{
 
 
 
-
+8.//
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -207,7 +197,7 @@ class Main{
 
 
 
-
+9.//
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -236,7 +226,7 @@ class Main{
 
 
 
-
+10.//
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -266,7 +256,7 @@ class Main{
 
 
 
-
+11.//
 import java.util.*;
 class Main {
 public static void main (String[] args) {
@@ -308,7 +298,7 @@ System.out.print("*");}
 
 
 
-
+12.//
 import java.util.*;
 class Main {
 public static void main (String[] args) {
@@ -360,7 +350,7 @@ System.out.print("*");}
 
 
 
-
+13.//
 import java.util.*;
 class Main {
 public static void main (String[] args) {
@@ -382,7 +372,7 @@ System.out.print(c+1+" ");
 
 
 
-
+14.//
 import java.util.*;
 class Main {
 public static void main (String[] args) {
@@ -402,7 +392,7 @@ System.out.print(c+1);
 44444
 55555
 
-
+15.//
 import java.util.*;
 class Main {
 public static void main (String[] args) {
@@ -423,7 +413,7 @@ System.out.print(r+1);
 4444
 55555
 
-
+16.//
 import java.util.*;
 class Main {
 public static void main (String[] args) {
@@ -444,7 +434,7 @@ System.out.print(c+1);
 1
 
 
-
+17.//
 import java.util.*;
 class Main {
 public static void main (String[] args) {
@@ -477,7 +467,7 @@ for (c=0; c<n-r-1; c++)
 
 
 
-
+18.//
 import java.util.*;
 class Main {
 public static void main (String[] args) {
