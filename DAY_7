@@ -79,7 +79,21 @@ class Main{
               System.out.print((char)(i));
           }
       }
-      
+
+
+7.//
+import java.util.*;
+class Main{
+      public static void main(String[]args){
+          Scanner sc=new Scanner(System.in);
+          String s=sc.nextLine();
+          int st=sc.nextInt();
+          int e=sc.nextInt();
+          StringBuilder obj1=new StringBuilder(s);
+          obj1.delete(st,e);
+          System.out.print(obj1);
+          }
+}
 }
 7.//
 
