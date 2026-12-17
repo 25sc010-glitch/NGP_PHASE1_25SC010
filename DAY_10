@@ -1,0 +1,175 @@
+1.//
+class Grandfather {
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        father f=new father();
+        Grandfather g=new Grandfather();
+        g.gen1();
+        f.gen2();
+        f.gen1();
+    }
+}
+2.//
+class Grandfather {
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class son extends Grandfather{
+    void gen3(){
+        System.out.println("money");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        father f=new father();
+        Grandfather g=new Grandfather();
+        son s=new son();
+        g.gen1();
+        f.gen2();
+        f.gen1();
+        s.gen3();
+        s.gen1();
+    }
+}
+
+3.//
+class Grandfather {
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class son extends Grandfather{
+    void gen3(){
+        System.out.println("money");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        father f=new father();
+        Grandfather g=new Grandfather();
+        son s=new son();
+        g.gen1();
+        f.gen2();
+        f.gen1();
+        s.gen3();
+        s.gen1();
+    }
+}
+
+4.//
+class Grandfather {
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends Grandfather{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class mother extends father{
+    void gen3()
+    {
+        System.out.println("house");
+    }
+}
+class son extends father{
+    void gen4(){
+        System.out.println("money");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        father f=new father();
+        Grandfather g=new Grandfather();
+        mother m=new mother();
+        son s=new son();
+        g.gen1();
+        f.gen2();
+        m.gen3();
+        s.gen4();
+        m.gen2();
+    
+    }
+}
+
+4.//
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
