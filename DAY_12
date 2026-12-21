@@ -375,3 +375,130 @@ System.out.println("Final Bill Amount: Rs. "+fa);
 
     }
 }
+
+
+
+//
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        ArrayList<Integer> obj = new ArrayList<>();
+
+        int n = sc.nextInt();
+
+        for (int i = 0; i < n; i++) {
+            obj.add(sc.nextInt());
+        }
+
+        int sum = 0;
+        int max = obj.get(0);
+
+        for (int m : obj) {
+            sum += m;
+
+            if (m > max) {
+                max = m;
+            }
+        }
+
+        if (sum > 0) {
+            System.out.print(sum);
+        }
+        else {
+            System.out.print(max);
+        }
+    }
+}
+
+
+1. push() 
+Adds an element to the top of the stack. 
+Stack<Integer> st = new Stack<>(); 
+st.push(10); 
+st.push(20); 
+st.push(30); 
+Output 
+[10, 20, 30] 
+2. pop() 
+Removes and returns the top element. 
+st.pop(); 
+Output 
+30 
+Stack becomes 
+[10, 20] 
+3. peek() 
+Returns the top element without removing it. 
+st.peek(); 
+Output 
+20 
+4. empty() 
+Checks whether the stack is empty. 
+st.empty(); 
+Output 
+false 
+5. search() 
+Returns the position of an element from the top (1-based). 
+st.search(10); 
+Output 
+2 
+6. add() 
+Adds an element to the end (inherited from Vector). 
+st.add(40); 
+Output 
+[10, 20, 40] 
+7. get() 
+Returns the element at the specified index. 
+st.get(1); 
+Output 
+20 
+8. set() 
+Updates an element. 
+st.set(1, 100); 
+Output 
+[10, 100, 40] 
+9. contains() 
+Checks whether an element exists. 
+st.contains(100); 
+Output 
+true 1. 
+
+import java.util.*;
+public class StackMethods {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        System.out.print("Enter number of elements: ");
+        int n = sc.nextInt();
+        System.out.println("Enter elements:");
+        for (int i = 0; i < n; i++) {
+            st.push(sc.nextInt());
+        }
+        System.out.println("Stack: " + st);
+        System.out.println("Pop: " + st.pop());
+        System.out.println("Peek: " + st.peek());
+        System.out.println("Empty: " + st.empty());
+        System.out.print("Enter element to search: ");
+        int x = sc.nextInt();
+        System.out.println("Search: " + st.search(x));
+        System.out.println("Add: ");
+        st.add(sc.nextInt());
+        System.out.println(st);
+        System.out.println("Get index 0: " + st.get(0));
+        st.set(0, 100);
+        System.out.println("Set: " + st);
+        System.out.println("Contains 100: " + st.contains(100));
+        st.remove(0);
+        System.out.println("Remove index: " + st);
+        st.remove(Integer.valueOf(st.peek()));
+        System.out.println("Remove object: " + st);
+        System.out.println("Size: " + st.size());
+        System.out.println("First Element: " + st.firstElement());
+        st.clear();
+        System.out.println("Clear: " + st);
+        System.out.println("IsEmpty: " + st.isEmpty());
+        sc.close();
+    }
+}
