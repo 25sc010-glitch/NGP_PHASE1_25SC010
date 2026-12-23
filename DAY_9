@@ -1,0 +1,102 @@
+1. DAFAULT CONSTRUCTOR:
+  import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(){
+		System.out.println(rollno+" "+name);
+    }
+	public static void main(String[] args) {
+	    Main obj=new Main();
+	}
+}
+OUTPUT:
+      O null
+2.PARAMETERIZED CONSTRUCTOR
+    import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno =r;
+        this.name = n;
+		System.out.println(rollno+""+name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int r = sc.nextInt();
+	    String n = sc.nextLine();
+	    Main obj = new Main(r,n);
+	}
+}
+OUTPUT:
+   21123 sundjf
+21123 sundjf
+
+3.AREA OF RECTANGLE:
+    import java.util.*;
+public class Main
+{
+    int length;
+    int breadth;
+    Main(int l,int b){
+        this.length = l;
+        this.breadth = b;
+		System.out.println("Area of the rectangle: "+length*breadth);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int l = sc.nextInt();
+	    int b = sc.nextInt();
+	    Main obj = new Main(l,b);
+	}
+}
+OUTPUT:
+  3 4
+Area of the rectangle: 12
+
+4.SIMPLE INTREST:
+   import java.util.*;
+public class Main
+{
+    int principle,time,rate;
+    Main(int p,int r,int t){
+        this.principle = p;
+        this.rate = r;
+        this.rate = t;
+		System.out.println("Simple Intrest: "+(p*r*t)/100);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int p = sc.nextInt();
+	    int r = sc.nextInt();
+	    int t = sc.nextInt();
+	    Main obj = new Main(p,r,t);
+	}
+}
+OUTPUT:
+   100000
+   5
+   5
+Simple Intrest: 25000
+
+5.SQUARE AND CUBE 
+ import java.util.*;
+public class Main
+{
+    int num;
+    Main(int n){
+        this.num = n;
+		System.out.println((int)Math.pow(n,2)+" "+(int)Math.pow(n,3));
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int n = sc.nextInt();
+	    Main obj = new Main(n);
+	}
+}
+OUTPUT:
+5
+25 125
