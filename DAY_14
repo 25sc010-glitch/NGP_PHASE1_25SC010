@@ -1,18 +1,137 @@
-1.
- import java.util.*;
-class Main{
-    static void display(int n){
-        if (n>0){
-            System.out.println(n+" ");
-            display(n-1);
-        }
+---- RECURSIVE FUNCTIONS ----
+
+1. SUM OF N NATURAL NUMBERS
+import java.util.*;
+public class Main{
+    static int sum(int n){
+        if(n==0)
+        return 0;
+        int res=sum(n-1);
+        return n+res;
     }
-    public static void main (String[] args) {
-        int n =3;
-        display(n);
-    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter Number: ");
+	    int n = sc.nextInt();
+	    System.out.println("Sum of Natural Numbers: "+sum(n));
+	}
 }
-OUTPUT:
- 3 
- 2 
- 1
+
+2. FACTORIAL OF A NUMBER
+import java.util.*;
+public class Main{
+    static int fact(int n){
+        if(n==1 || n==0)
+        return 1;
+        return n*fact(n-1);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter Number: ");
+	    int n = sc.nextInt();
+	    System.out.println("Factorial of Natural Number "+n+" : "+fact(n));
+	}
+}
+
+3. FIBONACCI SERIES
+import java.util.*;
+public class Main{
+    static int fib(int n){
+        if(n==0 || n==1)
+        return n;
+        return fib(n-2)+fib(n-1);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter Number: ");
+	    int n = sc.nextInt();
+	    int a = fib(n);
+	    for (int i = 0; i < n; i++)
+            System.out.print(fib(i) + " ");
+        System.out.println("\nFibonacci Series of "+n+" : "+a);
+	}
+}
+
+4. NUMBER OF STARS PRINTED
+import java.util.*;
+public class Main{
+    static void f(int n){
+        if(n==0)
+        return ;
+        f(n-1);
+        f(n-1);
+        System.out.print("*");
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();						// 3
+	    f(n);										// *******
+	}
+}
+
+5. 
+import java.util.*;
+public class Main{
+    static int f(int n){
+        if(n>100)
+        return n-10;
+        return f(f(n+11));
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();       				// 98
+	    System.out.println(f(n));   				// 91
+	}   
+}
+
+6. PRODUCT OF DIGITS
+import java.util.*;
+public class Main{
+    static int pd(int n){
+        if(n==0)
+        return 1;
+        return pd(n/10)*(n%10);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter Number : ");
+	    int n = sc.nextInt();                                       // 5678 = 5*6*7*8
+	    System.out.println("Product Of Digits "+n+": "+pd(n));       // 1680
+	}
+}
+
+7. POWER OF A NUMBER
+import java.util.*;
+public class Main{
+    static int pow(int n,int m){
+        
+        if(m==0)
+        return 1;
+        return n*pow(n,m-1);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the base number : ");			// 2
+		int n = sc.nextInt();
+		System.out.print("Enter the number of times : ");		// 3
+		int m = sc.nextInt();
+		System.out.println(pow(n,m));							// 8 (2*2*2=8)
+	}
+}
+
+8. COUNT THE NUMBER OF DIGITS IN A GIVEN NUMBER
+import java.util.*;
+public class Main{
+    static int c(int n){
+        if(n<10)
+        return 1;
+        return 1+c(n/10);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the number : ");
+		int a=0;
+		int n = sc.nextInt();
+		System.out.println(c(n));
+	}
+}
