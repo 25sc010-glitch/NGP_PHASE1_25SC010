@@ -1,0 +1,154 @@
+Sanjay637448
+NGP_PHASE1_25SC049
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Security and quality
+Insights
+NGP_PHASE1_25SC049
+/DAY_15 ( 24.12.2026 )
+Go to file
+t
+T
+Sanjay637448
+Sanjay637448
+Recursive Functions
+6066ab8
+ · 
+last week
+NGP_PHASE1_25SC049
+/DAY_15 ( 24.12.2026 )
+
+Code
+
+Blame
+131 lines (116 loc) · 2.94 KB
+1. SUM OF ARRAY ELEMENTS
+import java.util.*;
+public class Main{
+    static int sum(int a[],int n){
+        if(n==0)
+        return 0;
+        return a[n-1]+sum(a,n-1);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter number of elemnts: ");
+	    int n = sc.nextInt();
+	    int a[] = new int[n];
+	    for(int i=0;i<n;i++)
+	    a[i]=sc.nextInt();
+	    int x = sum(a,n);
+	    System.out.println("Sum of Array Elements: "+x);
+	}
+}
+
+2. LARGEST ELEMENT IN ARRAY
+import java.util.*;
+public class Main{
+    static int max(int a[],int n){
+        if(n==1)
+        return a[0];
+        int res = max(a,n-1);
+        if(a[n-1]>res)
+        return a[n-1];
+        return res;
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter number of elemnts: ");
+	    int n = sc.nextInt();
+	    int a[] = new int[n];
+	    for(int i=0;i<n;i++)
+	    a[i]=sc.nextInt();
+	    int x = max(a,n);
+	    System.out.println("Maximum Array Element: "+x);
+	}
+}
+
+3. REVERSE THE ARRAY 
+import java.util.*;
+public class Main{
+    static int rev(int a[],int s,int e){
+        if(s>=e)
+        return 1;
+        int temp = a[s];
+        a[s]=a[e];
+        a[e]=temp;
+        return rev(a,s+1,e-1);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter number of elemnts: ");
+	    int n = sc.nextInt();
+	    int a[] = new int[n];
+	    for(int i=0;i<n;i++)
+	    a[i]=sc.nextInt();
+	    int s = 0;
+	    int e = n-1;
+	    int x = rev(a,s,e);
+	    System.out.print("Reversed Array: ");
+	    for(int i=0;i<n;i++){
+	        System.out.print(a[i]+" ");
+	    }
+	}
+}
+
+4. MAXIMUM CONSECTIVE ZEROS
+import java.util.*;
+public class Main{
+    static int mcz(int a[],int n,int m,int fm){
+        if(n==a.length)
+        return fm;
+        if(a[n]==0)
+        m++;
+        if(m>fm)
+        fm=m;
+        else
+        m=0;
+        return mcz(a,n+1,m,fm);
+        
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter number of elemnts: ");
+	    int n = sc.nextInt();
+	    int a[] = new int[n];
+	    for(int i=0;i<n;i++)
+	    a[i]=sc.nextInt();
+	    int res=mcz(a,0,0,0);
+	    System.out.print("Maximum Consecutive Zeros: "+res);
+	}
+}
+
+5. REVERSE THE STRING
+import java.util.*;
+public class Main{
+    static int rev(char a[],int s,int e){
+        if(s>=e)
+        return 1;
+        char temp = a[s];
+        a[s]=a[e];
+        a[e]=temp;
+        return rev(a,s+1,e-1);
+    }
+
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    System.out.print("Enter the String: ");
+	    String ss = sc.next();
+	    char[] a = ss.toCharArray();
+	    int s=0;
+	    int e=a.length-1;
+	    rev(a,s,e);
+	    System.out.print("Reversed String: "+ new String(a));
+	}
+}
+
+
+
+
+https://www.hackerrank.com/contests/c-level1-mod8-array/challenges/c-l1-mod-8-array/problem?isFullScreen=true
