@@ -5,6 +5,7 @@ class Main{
     }
 }
 
+
 2.//by using user input(int)
 import java.util.Scanner;
 class Main{
