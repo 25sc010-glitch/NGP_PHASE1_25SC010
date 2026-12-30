@@ -20,6 +20,7 @@ class Main{
     }  
 }
 
+
 2.// prime number
 import java.util.*;
 class Main{
